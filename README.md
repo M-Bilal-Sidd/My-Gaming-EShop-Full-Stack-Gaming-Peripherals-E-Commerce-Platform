@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎮 Esports Core Store — Full-Stack Gaming E-Commerce Platform
 
-# Run and deploy your AI Studio app
+A type-safe, full-stack desktop and web application tailored for gaming peripherals. Built with React, TypeScript, Express, and Electron, featuring role-based access control, real-time inventory management, offline order queueing, and a support chatbot.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/06d3fbcd-4d4b-4d7d-88c8-f066b76e1dd0
+## ✨ Key Features
+- **Cross-Platform Application:** Operates seamlessly as both a web application and a native Electron desktop app (`.exe`).
+- **Offline Order Queueing:** Saves checkout data locally when offline and automatically syncs with the server upon reconnection.
+- **Admin Management Panel:** Real-time inventory adjustments, low-stock warnings, order status tracking, and product creation with Markdown support.
+- **Interactive E-Shop UI:** Features smooth flying animations on adding items to cart, live subtotal calculations, and instant product search/filtering[cite: 4].
+- **Automated Customer Support:** Built-in chatbot providing instant responses for warranties, shipping rates, and return policies[cite: 4].
+- **Role-Based Security:** Secure user authentication and password hashing using `bcryptjs`[cite: 4].
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
 
+- **Frontend:** React 19, TypeScript, Tailwind CSS, Framer Motion (`motion`), Lucide React[cite: 4]
+- **Desktop Engine:** Electron, Electron Builder, esbuild[cite: 4]
+- **Backend API:** Express.js, SQLite (via `sqlite3`), Node.js[cite: 4]
+- **Build Tools:** Vite, `tsx`, `dotenv`[cite: 4]
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm
+
+### Installation & Local Setup
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/M-Bilal-Sidd/My-Gaming-EShop-Full-Stack-Gaming-Peripherals-E-Commerce-Platform.git](https://github.com/M-Bilal-Sidd/My-Gaming-EShop-Full-Stack-Gaming-Peripherals-E-Commerce-Platform.git)
+   cd My-Gaming-EShop-Full-Stack-Gaming-Peripherals-E-Commerce-Platform
