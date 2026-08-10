@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build & Release Outputs
+dist/
+release/
+build/
+coverage/
+
+# Database & Environment Secrets
+database.sqlite
+.env
+.env.local
+.env.development.local
+.env.production.local
+!.env.example
+
+# Operating System & Log Files
+.DS_Store
+Thumbs.db
+*.log
