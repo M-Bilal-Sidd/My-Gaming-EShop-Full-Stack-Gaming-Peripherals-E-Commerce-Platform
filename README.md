@@ -1,4 +1,5 @@
 # 🎮 Esports Core Store — Full-Stack Gaming E-Commerce Platform
+<img width="1919" height="1031" alt="image(1)" src="https://github.com/user-attachments/assets/9b8290b6-53cb-48bc-acc6-0b35afa91cf5" />
 
 A type-safe, full-stack desktop and web application tailored for gaming peripherals. Built with React, TypeScript, Express, and Electron, featuring role-based access control, real-time inventory management, offline order queueing, and a support chatbot.
 
